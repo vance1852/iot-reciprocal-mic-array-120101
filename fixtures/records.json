@@ -1,0 +1,215 @@
+{
+  "sites": {
+    "nodes": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "budget": 8,
+    "maxSlotUs": 1200
+  },
+  "rates": {
+    "A": [
+      0.9998,
+      1.0002
+    ],
+    "B": [
+      0.999,
+      1.002
+    ],
+    "C": [
+      0.9997,
+      1.0004
+    ],
+    "D": [
+      0.9997,
+      1.0004
+    ]
+  },
+  "paths": [
+    {
+      "mark": 3,
+      "reciprocal": [
+        "AB",
+        "AC",
+        "BC",
+        "CD"
+      ],
+      "duration": [
+        480,
+        830
+      ]
+    },
+    {
+      "mark": 4,
+      "reciprocal": [
+        "AB",
+        "BC",
+        "BD"
+      ],
+      "duration": [
+        500,
+        880
+      ]
+    }
+  ],
+  "events": [
+    {
+      "device": "A",
+      "kind": "emit",
+      "boot": 5,
+      "mark": 3,
+      "slot": 1,
+      "code": "a1",
+      "local": 2000
+    },
+    {
+      "device": "B",
+      "kind": "hear",
+      "boot": 7,
+      "mark": 3,
+      "slot": 1,
+      "code": "a1",
+      "peaks": [
+        [
+          2211,
+          0.9
+        ],
+        [
+          2475,
+          0.92
+        ]
+      ]
+    },
+    {
+      "device": "C",
+      "kind": "hear",
+      "boot": 3,
+      "mark": 3,
+      "slot": 1,
+      "code": "a1",
+      "peaks": [
+        [
+          2632,
+          0.98
+        ]
+      ]
+    },
+    {
+      "device": "B",
+      "kind": "emit",
+      "boot": 7,
+      "mark": 3,
+      "slot": 2,
+      "code": "b2",
+      "local": 3150
+    },
+    {
+      "device": "screen",
+      "kind": "contact",
+      "slot": 3,
+      "mark": 4
+    },
+    {
+      "device": "A",
+      "kind": "hear",
+      "boot": 5,
+      "mark": 3,
+      "slot": 2,
+      "code": "b2",
+      "peaks": [
+        [
+          4321,
+          0.99
+        ]
+      ]
+    },
+    {
+      "device": "B",
+      "kind": "boot",
+      "boot": 8,
+      "mark": 4,
+      "slot": 3,
+      "local": 0
+    },
+    {
+      "device": "A",
+      "kind": "emit",
+      "boot": 5,
+      "mark": 4,
+      "slot": 4,
+      "code": "a4",
+      "local": 6700
+    },
+    {
+      "device": "B",
+      "kind": "hear",
+      "boot": 8,
+      "mark": 4,
+      "slot": 4,
+      "code": "a4",
+      "peaks": [
+        [
+          961,
+          0.92
+        ]
+      ]
+    },
+    {
+      "device": "B",
+      "kind": "compensation",
+      "boot": 8,
+      "mark": 4,
+      "slot": 6,
+      "correction": 90,
+      "effectiveLocal": 3600
+    },
+    {
+      "device": "C",
+      "kind": "emit",
+      "boot": 3,
+      "mark": 4,
+      "slot": 5,
+      "code": "c5",
+      "local": 6584
+    },
+    {
+      "device": "B",
+      "kind": "hear",
+      "boot": 8,
+      "mark": 4,
+      "slot": 5,
+      "code": "c5",
+      "peaks": [
+        [
+          2308,
+          0.96
+        ]
+      ]
+    },
+    {
+      "device": "B",
+      "kind": "emit",
+      "boot": 8,
+      "mark": 4,
+      "slot": 7,
+      "code": "b7",
+      "local": 4520
+    },
+    {
+      "device": "D",
+      "kind": "hear",
+      "boot": 3,
+      "mark": 4,
+      "slot": 7,
+      "code": "b7",
+      "peaks": [
+        [
+          10060,
+          0.95
+        ]
+      ]
+    }
+  ]
+}
